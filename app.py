@@ -12,8 +12,7 @@ from groq import Groq
 from typing import Any, List, Optional
 
 # Set up Groq client
-GROQ_API_KEY = "your_groq_api_key_here"
-os.environ["GROQ_API_KEY"] ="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"
+GROQ_API_KEY = os.environ["GROQ_API_KEY"]  # set this in your shell or with docker run -e
 groq_client = Groq(api_key=GROQ_API_KEY)
 
 # Custom LLM class for Groq
